@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "railrunner",
+  "version": "${version}",
+  "name": "RailRunner",
+  "description": "Client-side module that slowly lays rail (and minecarts) ahead of you. Only runs on servers you whitelist.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.railrunner.RailRunnerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
